@@ -7,6 +7,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\module\audit-logging\Nalan.Framework.AuditLogging.Domain.Shared\Nalan.Framework.AuditLogging.Domain.Shared.csproj" />
+    <ProjectReference Include="..\..\module\bbs\Nalan.Bbs.Domain.Shared\Nalan.Bbs.Domain.Shared.csproj" />
     <ProjectReference Include="..\..\module\rbac\Nalan.Framework.Rbac.Domain.Shared\Nalan.Framework.Rbac.Domain.Shared.csproj" />
   </ItemGroup>
 

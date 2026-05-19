@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<Import Project="..\..\..\common.props" />
+
+  <ItemGroup>
+    <PackageReference Include="Volo.Abp.Ddd.Domain.Shared" Version="$(AbpVersion)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\framework\Nalan.Framework.SqlSugarCore.Abstractions\Nalan.Framework.SqlSugarCore.Abstractions.csproj" />
+  </ItemGroup>
+
+</Project>

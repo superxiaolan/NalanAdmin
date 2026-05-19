@@ -1,6 +1,7 @@
 ﻿using Volo.Abp.Caching;
 using Volo.Abp.Domain;
 using Nalan.Abp.Domain.Shared;
+using Nalan.Bbs.Domain;
 using Nalan.Framework.AuditLogging.Domain;
 using Nalan.Framework.Mapster;
 using Nalan.Framework.Rbac.Domain;
@@ -16,6 +17,7 @@ namespace Nalan.Abp.Domain
         typeof(NalanFrameworkRbacDomainModule),
         typeof(NalanFrameworkAuditLoggingDomainModule),
         typeof(NalanFrameworkSettingManagementDomainModule),
+        typeof(NalanBbsDomainModule),
 
         typeof(NalanFrameworkMapsterModule),
         typeof(AbpDddDomainModule),

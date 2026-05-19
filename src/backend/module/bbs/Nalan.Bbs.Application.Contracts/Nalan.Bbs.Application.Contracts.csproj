@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<Import Project="..\..\..\common.props" />
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\framework\Nalan.Framework.Ddd.Application.Contracts\Nalan.Framework.Ddd.Application.Contracts.csproj" />
+    <ProjectReference Include="..\Nalan.Bbs.Domain.Shared\Nalan.Bbs.Domain.Shared.csproj" />
+  </ItemGroup>
+
+</Project>

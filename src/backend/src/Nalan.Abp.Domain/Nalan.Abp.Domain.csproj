@@ -10,6 +10,7 @@
     <ProjectReference Include="..\..\framework\Nalan.Framework.Mapster\Nalan.Framework.Mapster.csproj" />
     <ProjectReference Include="..\..\framework\Nalan.Framework.SqlSugarCore.Abstractions\Nalan.Framework.SqlSugarCore.Abstractions.csproj" />
     <ProjectReference Include="..\..\module\audit-logging\Nalan.Framework.AuditLogging.Domain\Nalan.Framework.AuditLogging.Domain.csproj" />
+    <ProjectReference Include="..\..\module\bbs\Nalan.Bbs.Domain\Nalan.Bbs.Domain.csproj" />
     <ProjectReference Include="..\..\module\rbac\Nalan.Framework.Rbac.Domain\Nalan.Framework.Rbac.Domain.csproj" />
     <ProjectReference Include="..\..\module\setting-management\Nalan.Framework.SettingManagement.Domain\Nalan.Framework.SettingManagement.Domain.csproj" />
     <ProjectReference Include="..\..\module\tenant-management\Nalan.Framework.TenantManagement.Domain\Nalan.Framework.TenantManagement.Domain.csproj" />

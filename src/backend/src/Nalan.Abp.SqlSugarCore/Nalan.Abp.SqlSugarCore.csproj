@@ -5,6 +5,7 @@
     <ProjectReference Include="..\..\framework\Nalan.Framework.Mapster\Nalan.Framework.Mapster.csproj" />
     <ProjectReference Include="..\..\framework\Nalan.Framework.SqlSugarCore\Nalan.Framework.SqlSugarCore.csproj" />
     <ProjectReference Include="..\..\module\audit-logging\Nalan.Framework.AuditLogging.SqlSugarCore\Nalan.Framework.AuditLogging.SqlSugarCore.csproj" />
+    <ProjectReference Include="..\..\module\bbs\Nalan.Bbs.SqlSugarCore\Nalan.Bbs.SqlSugarCore.csproj" />
     <ProjectReference Include="..\..\module\rbac\Nalan.Framework.Rbac.SqlSugarCore\Nalan.Framework.Rbac.SqlSugarCore.csproj" />
     <ProjectReference Include="..\..\module\setting-management\Nalan.Framework.SettingManagement.SqlSugarCore\Nalan.Framework.SettingManagement.SqlSugarCore.csproj" />
     <ProjectReference Include="..\..\module\tenant-management\Nalan.Framework.TenantManagement.SqlSugarCore\Nalan.Framework.TenantManagement.SqlSugarCore.csproj" />

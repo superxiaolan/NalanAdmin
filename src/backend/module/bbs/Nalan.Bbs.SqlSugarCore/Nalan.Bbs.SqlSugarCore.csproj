@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<Import Project="..\..\..\common.props" />
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\framework\Nalan.Framework.SqlSugarCore\Nalan.Framework.SqlSugarCore.csproj" />
+    <ProjectReference Include="..\Nalan.Bbs.Domain\Nalan.Bbs.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

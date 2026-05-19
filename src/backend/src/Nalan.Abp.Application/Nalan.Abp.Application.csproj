@@ -4,6 +4,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\framework\Nalan.Framework.Ddd.Application\Nalan.Framework.Ddd.Application.csproj" />
+    <ProjectReference Include="..\..\module\bbs\Nalan.Bbs.Application\Nalan.Bbs.Application.csproj" />
     <ProjectReference Include="..\..\module\rbac\Nalan.Framework.Rbac.Application\Nalan.Framework.Rbac.Application.csproj" />
     <ProjectReference Include="..\..\module\setting-management\Nalan.Framework.SettingManagement.Application\Nalan.Framework.SettingManagement.Application.csproj" />
     <ProjectReference Include="..\..\module\tenant-management\Nalan.Framework.TenantManagement.Application\Nalan.Framework.TenantManagement.Application.csproj" />

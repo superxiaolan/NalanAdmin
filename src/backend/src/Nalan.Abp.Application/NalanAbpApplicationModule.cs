@@ -1,5 +1,6 @@
 ﻿using Nalan.Abp.Application.Contracts;
 using Nalan.Abp.Domain;
+using Nalan.Bbs.Application;
 using Nalan.Framework.Ddd.Application;
 using Nalan.Framework.Rbac.Application;
 using Nalan.Framework.SettingManagement.Application;
@@ -13,9 +14,10 @@ namespace Nalan.Abp.Application
 
 
         typeof(NalanFrameworkRbacApplicationModule),
-        
+
         typeof(NalanFrameworkTenantManagementApplicationModule),
         typeof (NalanFrameworkSettingManagementApplicationModule),
+        typeof(NalanBbsApplicationModule),
 
         typeof(NalanFrameworkDddApplicationModule)
         )]

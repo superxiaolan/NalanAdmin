@@ -28,6 +28,7 @@ using Volo.Abp.MultiTenancy;
 using Volo.Abp.Swashbuckle;
 using Nalan.Abp.Application;
 using Nalan.Abp.SqlsugarCore;
+using Nalan.Bbs.Application;
 using Nalan.Framework.AspNetCore;
 using Nalan.Framework.AspNetCore.Authentication.OAuth;
 using Nalan.Framework.AspNetCore.Authentication.OAuth.Gitee;
@@ -76,6 +77,8 @@ namespace Nalan.Abp.Web
                     options => options.RemoteServiceName = "rbac");
                 options.ConventionalControllers.Create(typeof(NalanFrameworkTenantManagementApplicationModule).Assembly,
                     options => options.RemoteServiceName = "tenant-management");
+                options.ConventionalControllers.Create(typeof(NalanBbsApplicationModule).Assembly,
+                    options => options.RemoteServiceName = "bbs");
                 //统一前缀
                 options.ConventionalControllers.ConventionalControllerSettings.ForEach(x => x.RootPath = "api/app");
             });

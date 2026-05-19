@@ -1,5 +1,6 @@
 ﻿using Nalan.Abp.Domain;
 using Nalan.Abp.SqlSugarCore;
+using Nalan.Bbs.SqlSugarCore;
 using Nalan.Framework.AuditLogging.SqlSugarCore;
 using Nalan.Framework.Mapster;
 using Nalan.Framework.Rbac.SqlSugarCore;
@@ -15,6 +16,7 @@ namespace Nalan.Abp.SqlsugarCore
         typeof(NalanFrameworkSettingManagementSqlSugarCoreModule),
         typeof(NalanFrameworkAuditLoggingSqlSugarCoreModule),
         typeof(NalanFrameworkTenantManagementSqlSugarCoreModule),
+        typeof(NalanBbsSqlSugarCoreModule),
         typeof(NalanFrameworkMapsterModule),
         typeof(NalanFrameworkSqlSugarCoreModule)
     )]
