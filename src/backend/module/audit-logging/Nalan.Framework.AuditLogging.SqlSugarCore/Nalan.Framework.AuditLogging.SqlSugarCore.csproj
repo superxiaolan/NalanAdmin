@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<Import Project="..\..\..\common.props" />
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\framework\Nalan.Framework.Mapster\Nalan.Framework.Mapster.csproj" />
+    <ProjectReference Include="..\..\..\framework\Nalan.Framework.SqlSugarCore\Nalan.Framework.SqlSugarCore.csproj" />
+    <ProjectReference Include="..\Nalan.Framework.AuditLogging.Domain\Nalan.Framework.AuditLogging.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

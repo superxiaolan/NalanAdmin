@@ -1,0 +1,85 @@
+# ===== macOS =====
+.DS_Store
+
+# ===== IDE =====
+.idea/
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.userprefs
+*.sln.docstates
+*.sln.iml
+
+# ===== .NET (backend) =====
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+bld/
+
+# MSTest / xUnit results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.VisualState.xml
+TestResult.xml
+
+# Build artifacts
+*.pdb
+*.ilk
+*.obj
+*.pch
+*.tmp
+*.tmp_proj
+*.log
+project.lock.json
+artifacts/
+
+# NuGet
+*.nupkg
+**/packages/*
+!**/packages/build/
+*.nuget.props
+*.nuget.targets
+
+# Publish
+publish/
+PublishScripts/
+*.[Pp]ublish.xml
+*.azurePubxml
+*.pubxml
+*.publishproj
+
+# SQL Server
+*.mdf
+*.ldf
+
+# ===== Frontend (Node / Vite) =====
+node_modules/
+dist/
+.eslintcache
+*.local
+package-lock.json
+.npm/
+.pnpm-store/
+
+# ===== App-specific =====
+# 后端运行时产物
+src/backend/src/Nalan.Abp.Web/appsettings.Development.json
+src/backend/src/Nalan.Abp.Web/appsettings.Staging.json
+src/backend/src/Nalan.Abp.Web/appsettings.Production.json
+src/backend/src/Nalan.Abp.Web/logs/
+src/backend/src/Nalan.Abp.Web/*.db
+!src/backend/src/Nalan.Abp.Web/ip2region.db
+src/backend/test/**/appsettings.Development.json
+src/backend/test/**/appsettings.Production.json
+src/backend/tool/Nalan.Abp.Tool.Web/appsettings.Development.json
+database_backup/
+
+# ABP install-libs 产物
+**/wwwroot/libs/*

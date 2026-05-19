@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<Import Project="..\..\..\common.props" />
+
+
+  <ItemGroup>
+
+    <PackageReference Include="AlibabaCloud.SDK.Dysmsapi20170525" Version="2.0.24" />
+
+    <PackageReference Include="IPTools.China" Version="1.6.0" />
+
+<!--    <PackageReference Include="TencentCloudSDK" Version="3.0.966" />-->
+
+    <PackageReference Include="UAParser" Version="3.1.47" />
+
+    <PackageReference Include="Volo.Abp.AspNetCore.SignalR" Version="$(AbpVersion)" />
+
+    <PackageReference Include="Volo.Abp.Ddd.Domain" Version="$(AbpVersion)" />
+	  <PackageReference Include="Volo.Abp.Caching" Version="$(AbpVersion)" />
+    <PackageReference Include="Volo.Abp.Imaging.ImageSharp" Version="$(AbpVersion)" />
+    
+	  
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="DistributedLock.Redis" Version="1.0.3" />
+    <PackageReference Include="Volo.Abp.DistributedLocking" Version="$(AbpVersion)" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\framework\Nalan.Framework.Caching.FreeRedis\Nalan.Framework.Caching.FreeRedis.csproj" />
+    <ProjectReference Include="..\..\..\framework\Nalan.Framework.SqlSugarCore.Abstractions\Nalan.Framework.SqlSugarCore.Abstractions.csproj" />
+    <ProjectReference Include="..\Nalan.Framework.Rbac.Domain.Shared\Nalan.Framework.Rbac.Domain.Shared.csproj" />
+  </ItemGroup>
+
+</Project>
